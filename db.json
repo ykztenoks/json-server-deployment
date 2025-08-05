@@ -1,33 +1,82 @@
 {
-  "projects": [
+  "recipes": [
     {
-      "id": 1,
-      "title": "Module 2 Project",
-      "description": "Module 2 project - Integrate a React app with backend.",
-      "userId": 1
+      "name": "Tharion Blackblade",
+      "attributes": ["stealth", "dual-wielding", "agility"],
+      "origin": "Shadowmere Forest",
+      "health": 87
     },
     {
-      "id": 2,
-      "title": "Module 3 Project",
-      "description": "Create a full-stack application using MERN stack.",
-      "userId": 1
-    }
-  ],
-  "tasks": [
-    {
-      "id": 1,
-      "projectId": 1,
-      "description": "Use Vite to create a basic React app"
+      "name": "Elaria Sunfire",
+      "attributes": ["pyromancy", "flight", "radiance"],
+      "origin": "Ashen Peaks",
+      "health": 95
     },
     {
-      "id": 2,
-      "projectId": 1,
-      "description": "Install React Router and setup routes"
+      "name": "Brogor Stonefist",
+      "attributes": ["strength", "endurance", "earth magic"],
+      "origin": "Stonehelm Mountains",
+      "health": 110
     },
     {
-      "id": 3,
-      "projectId": 2,
-      "description": "Create a form with 5 input fields"
+      "name": "Nyx Hollowshade",
+      "attributes": ["invisibility", "necromancy", "speed"],
+      "origin": "Duskwither Hollow",
+      "health": 70
+    },
+    {
+      "name": "Kairo Windrider",
+      "attributes": ["archery", "wind manipulation", "precision"],
+      "origin": "Skyrend Cliffs",
+      "health": 88
+    },
+    {
+      "name": "Zira Vortex",
+      "attributes": ["telekinesis", "energy blast", "flight"],
+      "origin": "Nexus Citadel",
+      "health": 92
+    },
+    {
+      "name": "Durnak Emberfury",
+      "attributes": ["berserker rage", "fire resistance", "battle cry"],
+      "origin": "Molten Wastes",
+      "health": 105
+    },
+    {
+      "name": "Mira Soulwhisper",
+      "attributes": ["healing", "spirit bond", "aura shield"],
+      "origin": "Whispering Glade",
+      "health": 78
+    },
+    {
+      "name": "Fenric Icebane",
+      "attributes": ["ice manipulation", "deflection", "tracking"],
+      "origin": "Frostveil Reach",
+      "health": 91
+    },
+    {
+      "name": "Talos Grimfang",
+      "attributes": ["intimidation", "war cry", "brute force"],
+      "origin": "Bloodfang Barrens",
+      "health": 102
+    },
+    {
+      "name": "Selene Moondancer",
+      "attributes": ["moonlight magic", "teleportation", "grace"],
+      "origin": "Silverlight Enclave",
+      "health": 83
+    },
+    {
+      "name": "Jorven Ironsoul",
+      "attributes": ["metal control", "fortitude", "tactical mind"],
+      "origin": "Ironspire Forge",
+      "health": 98
+    },
+    {
+      "name": "Aeris Driftcloud",
+      "attributes": ["cloudwalking", "aerial combat", "camouflage"],
+      "origin": "Nimbus Fields",
+      "health": 86
     }
   ]
 }
